@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AJS — Maker Portfolio</title>
+<meta name="description" content="AJS — maker portfolio: builds, skills and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&amp;family=JetBrains+Mono:wght@400;500&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#0a1017}
+a{color:#5cc8ff;text-decoration:none}a:hover{color:#a6e1ff}
+.grid-on{background-image:linear-gradient(rgba(120,170,220,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(120,170,220,.06) 1px,transparent 1px);background-size:48px 48px}
+.mono{font-family:'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase}
+.disp{font-family:Orbitron,sans-serif;letter-spacing:.04em}
+.brk{position:relative}.brk::before,.brk::after{content:"";position:absolute;width:16px;height:16px;border:0 solid var(--a);pointer-events:none}
+.brk::before{top:-1px;left:-1px;border-width:2px 0 0 2px}.brk::after{bottom:-1px;right:-1px;border-width:0 2px 2px 0}
+.navlink{color:#aebccb;padding:12px 4px}.navlink:hover{color:var(--a)}
+.card{transition:transform .3s,border-color .3s}.card:hover{transform:translateY(-6px);border-color:var(--a)}
+.flight{position:absolute;display:flex;align-items:center;animation:fly 16s linear infinite;pointer-events:none}
+.trail{width:280px;height:2px;background:linear-gradient(90deg,transparent,rgba(166,225,255,.7))}
+.f2{animation:fly2 30s linear -11s infinite;opacity:.45;transform:scale(-.55,.55)}
+.sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(92,200,255,.5),transparent 22%);animation:spin 4s linear infinite}
+.blip{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--a);box-shadow:0 0 10px var(--a);animation:blip 4s ease-out infinite}
+.blink{animation:blink 1.4s steps(2) infinite}.ticker{display:flex;width:max-content;animation:tick 40s linear infinite}
+.descend{position:absolute;left:-13px;animation:descend 9s ease-in-out infinite}.light{animation:chase 1.9s linear infinite}
+.still .anim,.still .flight,.still .sweep,.still .blip,.still .blink,.still .ticker,.still .descend,.still .light{animation-play-state:paused}
+@keyframes fly{0%{left:-35%;top:11%}100%{left:110%;top:2%}}@keyframes fly2{0%{left:110%;top:90%}100%{left:-35%;top:93%}}@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes blip{0%,100%{opacity:0;transform:scale(.4)}10%{opacity:1;transform:scale(1.3)}60%{opacity:.25}}
+@keyframes blink{50%{opacity:.15}}@keyframes tick{to{transform:translateX(-50%)}}
+@keyframes descend{0%{top:0;opacity:0}10%{opacity:1}90%{opacity:1}100%{top:calc(100% - 26px);opacity:0}}
+@keyframes chase{0%,100%{opacity:.15}8%{opacity:1;box-shadow:0 0 12px var(--a)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="grid-on" style="--a: #5cc8ff; min-height: 100vh; color: #dce6f0; font-family: Inter, sans-serif; font-size: 16px; line-height: 1.6">
+
+<header style="border-bottom: 1px solid #1d2a38; background: rgba(10,16,23,.94)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; color: #eef4fa">
+<svg width="30" height="30" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true" style="transform: rotate(-45deg); color: var(--a)"><path d="M60 32c0-2-3-3-6-3H38L24 10h-6l10 19H12l-5-8H3l3 11-3 11h4l5-8h16l-10 19h6l14-19h16c3 0 6-1 6-3z"></path></svg>
+<span class="disp" style="font-weight: 800; font-size: 22px">AJS</span>
+<span class="mono" style="font-size: 11px; color: #8a9bb0">// Flight Lab</span>
+</a>
+<nav class="mono" style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 12px">
+<a class="navlink" href="#builds">01 Hangar</a>
+<a class="navlink" href="#loadout">02 Systems</a>
+<a class="navlink" href="#log">03 Flight log</a>
+<a class="navlink" href="#contact">04 Tower</a>
+</nav>
+</div>
+<div class="mono" style="overflow: hidden; border-top: 1px solid #1d2a38; background: #0d151e; font-size: 11px; color: #8a9bb0; padding: 8px 0">
+<div class="ticker">
+<span style="padding-right: 48px">▲ AJS Flight Lab · Now boarding: new builds · Weather: clear · Visibility: unlimited · All systems nominal · Cleared for takeoff ·</span>
+<span style="padding-right: 48px">▲ AJS Flight Lab · Now boarding: new builds · Weather: clear · Visibility: unlimited · All systems nominal · Cleared for takeoff ·</span>
+<span style="padding-right: 48px">▲ AJS Flight Lab · Now boarding: new builds · Weather: clear · Visibility: unlimited · All systems nominal · Cleared for takeoff ·</span>
+<span style="padding-right: 48px">▲ AJS Flight Lab · Now boarding: new builds · Weather: clear · Visibility: unlimited · All systems nominal · Cleared for takeoff ·</span>
+</div>
+</div>
+</header>
+
+<div style="position: relative; overflow: hidden">
+<div class="flight" aria-hidden="true"><div class="trail"></div><svg width="44" height="44" viewBox="0 0 64 64" fill="#eef4fa" style="transform: rotate(-12deg)"><path d="M60 32c0-2-3-3-6-3H38L24 10h-6l10 19H12l-5-8H3l3 11-3 11h4l5-8h16l-10 19h6l14-19h16c3 0 6-1 6-3z"></path></svg></div>
+<div class="flight f2" aria-hidden="true"><div class="trail"></div><svg width="44" height="44" viewBox="0 0 64 64" fill="#eef4fa" style="transform: rotate(-12deg)"><path d="M60 32c0-2-3-3-6-3H38L24 10h-6l10 19H12l-5-8H3l3 11-3 11h4l5-8h16l-10 19h6l14-19h16c3 0 6-1 6-3z"></path></svg></div>
+<section id="top" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 96px 32px 88px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div class="mono" style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--a)">
+<span class="blink" style="width: 8px; height: 8px; border-radius: 50%; background: var(--a); display: inline-block"></span>
+Status: airborne · Open to collabs
+</div>
+<h1 class="disp" style="margin: 0; font-weight: 800; font-size: clamp(64px, 10vw, 128px); line-height: .9; color: #f2f7fc">AJS<span class="blink" style="color: var(--a)">_</span></h1>
+<p class="disp" style="margin: 0; font-weight: 600; font-size: 24px; line-height: 1.35; color: #c3d0dd; max-width: 560px">Maker. Builder. Engineering things from the ground up.</p>
+<p style="margin: 0; color: #9fb0c2; max-width: 520px">I design and build physical things: electronics, 3D-printed parts, and whatever the bench needs next. This is the record of what I have made, how I made it, and what I learned along the way.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px">
+<a href="#builds" class="mono" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; background: var(--a); color: #06101a; font-size: 13px; font-weight: 500">Enter hangar
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+<a href="#contact" class="mono" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1px solid #34495f; color: #dce6f0; font-size: 13px">Contact tower</a>
+</div>
+</div>
+<div class="brk" style="border: 1px solid #22303f; background: rgba(14,22,31,.9); padding: 18px; display: flex; flex-direction: column; gap: 16px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8a9bb0"><span>Pilot profile</span><span>HDG 270 · ALT FL350</span></div>
+<!-- PHOTO: replace the div below with <img src="your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #142030; color: #8a9bb0; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px">Photo of AJS</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; align-items: center">
+<div style="position: relative; width: 132px; height: 132px; flex: none; border-radius: 50%; border: 1px solid #2a4a63; background: repeating-radial-gradient(circle, transparent 0 21px, rgba(92,200,255,.2) 21px 22px)" aria-hidden="true">
+<div style="position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: rgba(92,200,255,.2)"></div>
+<div style="position: absolute; top: 50%; left: 0; right: 0; height: 1px; background: rgba(92,200,255,.2)"></div>
+<div class="sweep"></div>
+<div class="blip" style="top: 30%; left: 62%"></div>
+<div class="blip" style="top: 64%; left: 28%; animation-delay: 2.1s"></div>
+<div class="blip" style="top: 72%; left: 70%; animation-delay: 1.2s"></div>
+</div>
+<div style="flex: 1 1 200px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: #22303f; border: 1px solid #22303f">
+<div style="background: #0e161f; padding: 10px 12px"><div class="mono" style="font-size: 10px; color: #8a9bb0">Callsign</div><div class="disp" style="font-size: 15px; font-weight: 600">AJS</div></div>
+<div style="background: #0e161f; padding: 10px 12px"><div class="mono" style="font-size: 10px; color: #8a9bb0">Base</div><div class="disp" style="font-size: 15px; font-weight: 600">[Your city]</div></div>
+<div style="background: #0e161f; padding: 10px 12px"><div class="mono" style="font-size: 10px; color: #8a9bb0">Focus</div><div class="disp" style="font-size: 15px; font-weight: 600">Hardware</div></div>
+<div style="background: #0e161f; padding: 10px 12px"><div class="mono" style="font-size: 10px; color: #8a9bb0">Status</div><div class="disp" style="font-size: 15px; font-weight: 600; color: var(--a)">Active</div></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+
+<section id="builds" style="border-top: 1px solid #1d2a38">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px">
+<div><div class="mono" style="font-size: 12px; color: var(--a)">01 // Departures</div>
+<h2 class="disp" style="margin: 8px 0 0; font-size: 44px; line-height: 1.1; color: #f2f7fc">Hangar</h2></div>
+<p style="margin: 0; color: #9fb0c2; max-width: 420px">Selected projects. Each one covers the problem, the build, and the result.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 24px">
+<article class="card brk" style="border: 1px solid #22303f; background: #0e161f; display: flex; flex-direction: column">
+<!-- PHOTO: replace the div below with <img src="your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #142030; border-bottom: 1px solid #22303f; display: flex; align-items: center; justify-content: center; color: #8a9bb0; font-family: 'JetBrains Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8a9bb0"><span>Flight AJS-001</span><span style="color: var(--a)">Electronics</span></div>
+<h3 class="disp" style="margin: 0; font-size: 20px; line-height: 1.3; color: #f2f7fc">[Project name]</h3>
+<p style="margin: 0; color: #9fb0c2; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8a9bb0; padding-top: 10px; border-top: 1px dashed #2a3a4c">Cargo: [parts, tools, software]</div>
+</div>
+</article>
+<article class="card brk" style="border: 1px solid #22303f; background: #0e161f; display: flex; flex-direction: column">
+<!-- PHOTO: replace the div below with <img src="your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #142030; border-bottom: 1px solid #22303f; display: flex; align-items: center; justify-content: center; color: #8a9bb0; font-family: 'JetBrains Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8a9bb0"><span>Flight AJS-002</span><span style="color: var(--a)">3D print</span></div>
+<h3 class="disp" style="margin: 0; font-size: 20px; line-height: 1.3; color: #f2f7fc">[Project name]</h3>
+<p style="margin: 0; color: #9fb0c2; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8a9bb0; padding-top: 10px; border-top: 1px dashed #2a3a4c">Cargo: [parts, tools, software]</div>
+</div>
+</article>
+<article class="card brk" style="border: 1px solid #22303f; background: #0e161f; display: flex; flex-direction: column">
+<!-- PHOTO: replace the div below with <img src="your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #142030; border-bottom: 1px solid #22303f; display: flex; align-items: center; justify-content: center; color: #8a9bb0; font-family: 'JetBrains Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8a9bb0"><span>Flight AJS-003</span><span style="color: var(--a)">Robotics</span></div>
+<h3 class="disp" style="margin: 0; font-size: 20px; line-height: 1.3; color: #f2f7fc">[Project name]</h3>
+<p style="margin: 0; color: #9fb0c2; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8a9bb0; padding-top: 10px; border-top: 1px dashed #2a3a4c">Cargo: [parts, tools, software]</div>
+</div>
+</article>
+<article class="card brk" style="border: 1px solid #22303f; background: #0e161f; display: flex; flex-direction: column">
+<!-- PHOTO: replace the div below with <img src="your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #142030; border-bottom: 1px solid #22303f; display: flex; align-items: center; justify-content: center; color: #8a9bb0; font-family: 'JetBrains Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8a9bb0"><span>Flight AJS-004</span><span style="color: var(--a)">Woodwork</span></div>
+<h3 class="disp" style="margin: 0; font-size: 20px; line-height: 1.3; color: #f2f7fc">[Project name]</h3>
+<p style="margin: 0; color: #9fb0c2; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8a9bb0; padding-top: 10px; border-top: 1px dashed #2a3a4c">Cargo: [parts, tools, software]</div>
+</div>
+</article>
+<article class="card brk" style="border: 1px solid #22303f; background: #0e161f; display: flex; flex-direction: column">
+<!-- PHOTO: replace the div below with <img src="your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #142030; border-bottom: 1px solid #22303f; display: flex; align-items: center; justify-content: center; color: #8a9bb0; font-family: 'JetBrains Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8a9bb0"><span>Flight AJS-005</span><span style="color: var(--a)">Code</span></div>
+<h3 class="disp" style="margin: 0; font-size: 20px; line-height: 1.3; color: #f2f7fc">[Project name]</h3>
+<p style="margin: 0; color: #9fb0c2; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8a9bb0; padding-top: 10px; border-top: 1px dashed #2a3a4c">Cargo: [parts, tools, software]</div>
+</div>
+</article>
+<article class="card brk" style="border: 1px solid #22303f; background: #0e161f; display: flex; flex-direction: column">
+<!-- PHOTO: replace the div below with <img src="your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #142030; border-bottom: 1px solid #22303f; display: flex; align-items: center; justify-content: center; color: #8a9bb0; font-family: 'JetBrains Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8a9bb0"><span>Flight AJS-006</span><span style="color: var(--a)">Repair</span></div>
+<h3 class="disp" style="margin: 0; font-size: 20px; line-height: 1.3; color: #f2f7fc">[Project name]</h3>
+<p style="margin: 0; color: #9fb0c2; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8a9bb0; padding-top: 10px; border-top: 1px dashed #2a3a4c">Cargo: [parts, tools, software]</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="loadout" style="border-top: 1px solid #1d2a38; background: #0c131b">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 40px">
+<div><div class="mono" style="font-size: 12px; color: var(--a)">02 // Pre-flight check</div>
+<h2 class="disp" style="margin: 8px 0 0; font-size: 44px; line-height: 1.1; color: #f2f7fc">Systems</h2></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px">
+<div class="card" style="border: 1px solid #22303f; background: #0e161f; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div class="mono" style="display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #f2f7fc"><span>A · Fabrication</span><span class="blink" style="color: var(--a); font-size: 10px">● Go</span></div>
+<ul style="margin: 0; padding-left: 18px; color: #9fb0c2; display: flex; flex-direction: column; gap: 6px"><li>3D printing (FDM)</li><li>CAD modelling</li><li>Laser cutting</li><li>Hand &amp; power tools</li></ul>
+</div>
+<div class="card" style="border: 1px solid #22303f; background: #0e161f; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div class="mono" style="display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #f2f7fc"><span>B · Electronics</span><span class="blink" style="color: var(--a); font-size: 10px; animation-delay: .4s">● Go</span></div>
+<ul style="margin: 0; padding-left: 18px; color: #9fb0c2; display: flex; flex-direction: column; gap: 6px"><li>Soldering</li><li>Arduino / microcontrollers</li><li>Sensors &amp; motors</li><li>Circuit design</li></ul>
+</div>
+<div class="card" style="border: 1px solid #22303f; background: #0e161f; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div class="mono" style="display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #f2f7fc"><span>C · Code</span><span class="blink" style="color: var(--a); font-size: 10px; animation-delay: .8s">● Go</span></div>
+<ul style="margin: 0; padding-left: 18px; color: #9fb0c2; display: flex; flex-direction: column; gap: 6px"><li>C / C++</li><li>Python</li><li>[Add a language]</li></ul>
+</div>
+<div class="card" style="border: 1px solid #22303f; background: #0e161f; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div class="mono" style="display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #f2f7fc"><span>D · On the bench</span><span class="blink" style="color: var(--a); font-size: 10px; animation-delay: 1.2s">● Go</span></div>
+<ul style="margin: 0; padding-left: 18px; color: #9fb0c2; display: flex; flex-direction: column; gap: 6px"><li>[Your printer]</li><li>[Your iron]</li><li>[Your multimeter]</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="log" style="border-top: 1px solid #1d2a38">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 40px">
+<div><div class="mono" style="font-size: 12px; color: var(--a)">03 // Flight path</div>
+<h2 class="disp" style="margin: 8px 0 0; font-size: 44px; line-height: 1.1; color: #f2f7fc">Flight log</h2></div>
+<div style="position: relative; margin-left: 14px; padding-left: 40px; border-left: 2px dashed #2a4a63; display: flex; flex-direction: column; gap: 36px">
+<svg class="descend" width="26" height="26" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true" style="color: var(--a); transform: rotate(90deg)"><path d="M60 32c0-2-3-3-6-3H38L24 10h-6l10 19H12l-5-8H3l3 11-3 11h4l5-8h16l-10 19h6l14-19h16c3 0 6-1 6-3z"></path></svg>
+<div><div class="mono" style="font-size: 13px; color: var(--a)">[Year]</div><div class="disp" style="font-size: 18px; font-weight: 600; color: #f2f7fc; margin-top: 4px">[Competition, award or milestone]</div><div style="color: #9fb0c2">One line on what happened.</div></div>
+<div><div class="mono" style="font-size: 13px; color: var(--a)">[Year]</div><div class="disp" style="font-size: 18px; font-weight: 600; color: #f2f7fc; margin-top: 4px">[Club, team or course joined]</div><div style="color: #9fb0c2">One line on what happened.</div></div>
+<div><div class="mono" style="font-size: 13px; color: var(--a)">[Year]</div><div class="disp" style="font-size: 18px; font-weight: 600; color: #f2f7fc; margin-top: 4px">First build</div><div style="color: #9fb0c2">Wheels up. Where it all started.</div></div>
+</div>
+</div>
+</section>
+
+<section id="contact" style="border-top: 1px solid #1d2a38; background: #0c131b">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div class="mono" style="font-size: 12px; color: var(--a)">04 // Tower frequency</div>
+<h2 class="disp" style="margin: 0; font-size: 44px; line-height: 1.1; color: #f2f7fc">Request clearance</h2>
+<p style="margin: 0; color: #9fb0c2; max-width: 440px">Got a project, a part that needs designing, or a build to swap notes on? Send a message.</p>
+</div>
+<div class="mono" style="display: flex; flex-direction: column; border-top: 1px solid #22303f">
+<a href="mailto:you@example.com" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid #22303f; font-size: 14px"><span style="color: #8a9bb0">Email</span><span>[your email]</span></a>
+<a href="#" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid #22303f; font-size: 14px"><span style="color: #8a9bb0">GitHub</span><span>[@handle]</span></a>
+<a href="#" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid #22303f; font-size: 14px"><span style="color: #8a9bb0">Instagram</span><span>[@handle]</span></a>
+<a href="#" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid #22303f; font-size: 14px"><span style="color: #8a9bb0">Printables</span><span>[@handle]</span></a>
+</div>
+</div>
+<div aria-hidden="true" style="max-width: 1240px; margin: 0 auto; padding: 0 32px; display: flex; justify-content: space-between; gap: 6px">
+<span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.00s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.08s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.16s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.24s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.32s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.40s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.48s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.56s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.64s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.72s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.80s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.88s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 0.96s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 1.04s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 1.12s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 1.20s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 1.28s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 1.36s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 1.44s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 1.52s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 1.60s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 1.68s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 1.76s"></span><span class="light" style="width: 10px; height: 4px; background: var(--a); animation-delay: 1.84s"></span>
+</div>
+<div class="mono" style="max-width: 1240px; margin: 0 auto; padding: 20px 32px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 11px; color: #8a9bb0">
+<span>© 2026 AJS · Built at the bench</span><span>Over and out ▲</span>
+</div>
+</section>
+
+</div>
+</body>
+</html>
