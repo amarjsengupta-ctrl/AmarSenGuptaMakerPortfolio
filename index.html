@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AJS — Maker Portfolio</title>
+<meta name="description" content="AJS — maker portfolio: builds, skills and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+:root{--accent:#a9d46f}
+body{margin:0;background:#121412}
+a{color:#a9d46f;text-decoration:none}a:hover{color:#c8ec95}
+.grid-on{background-image:linear-gradient(rgba(140,160,120,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(140,160,120,.07) 1px,transparent 1px);background-size:40px 40px}
+.brk{position:relative}
+.brk::before,.brk::after{content:"";position:absolute;width:14px;height:14px;border-color:#6f8a3c;border-style:solid;pointer-events:none}
+.brk::before{top:-1px;left:-1px;border-width:2px 0 0 2px}
+.brk::after{bottom:-1px;right:-1px;border-width:0 2px 2px 0}
+.mono{font-family:'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
+.navlink{color:#b9bfb2;padding:12px 4px}.navlink:hover{color:#a9d46f}
+</style>
+</head>
+<body>
+<div class="grid-on" style="min-height: 100vh; color: #d9ddd2; font-family: Inter, sans-serif; font-size: 16px; line-height: 1.6">
+
+<header style="border-bottom: 1px solid #2c312a; background: rgba(18,20,18,.92)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; color: #e7eadf">
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 2 27 9v12l-12 7L3 21V9z"></path><path d="M15 9v12M9 12l6 3 6-3"></path></svg>
+<span style="font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: .12em">AJS</span>
+<span class="mono" style="font-size: 11px; color: #8f978a">// Workshop</span>
+</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 12px" class="mono">
+<a class="navlink" href="#builds">01 Builds</a>
+<a class="navlink" href="#loadout">02 Loadout</a>
+<a class="navlink" href="#log">03 Field log</a>
+<a class="navlink" href="#contact">04 Contact</a>
+</nav>
+</div>
+</header>
+
+<section id="top" style="max-width: 1240px; margin: 0 auto; padding: 88px 32px 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div class="mono" style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--accent)">
+<span style="width: 8px; height: 8px; background: var(--accent); display: inline-block"></span>
+Status: building · Open to collabs
+</div>
+<h1 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: clamp(56px, 9vw, 112px); line-height: .92; letter-spacing: .02em; color: #eef1e8">AJS<span style="color: var(--accent)">_</span></h1>
+<p style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.25; color: #c4cabb; max-width: 560px">Maker. Builder. Breaks things on purpose to find out how they work.</p>
+<p style="margin: 0; color: #a3aa9c; max-width: 520px">I design and build physical things: electronics, 3D-printed parts, and whatever the bench needs next. This is the record of what I have made, how I made it, and what I learned along the way.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px">
+<a href="#builds" class="mono" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; background: var(--accent); color: #121412; font-size: 13px; font-weight: 500">View builds
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+<a href="#contact" class="mono" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1px solid #4a5244; color: #d9ddd2; font-size: 13px">Make contact</a>
+</div>
+</div>
+<div class="brk" style="border: 1px solid #2f352c; background: #1a1d19; padding: 18px; display: flex; flex-direction: column; gap: 14px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8f978a"><span>ID-Card / Operator</span><span>REV 2026</span></div>
+<!-- PHOTO: replace this div with <img src="images/your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 3; background: #232821; color: #8f978a; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px">Photo of AJS at the bench</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: #2f352c; border: 1px solid #2f352c">
+<div style="background: #1a1d19; padding: 12px"><div class="mono" style="font-size: 10px; color: #8f978a">Callsign</div><div style="font-family: 'Chakra Petch', sans-serif; font-size: 18px; font-weight: 600">AJS</div></div>
+<div style="background: #1a1d19; padding: 12px"><div class="mono" style="font-size: 10px; color: #8f978a">Base</div><div style="font-family: 'Chakra Petch', sans-serif; font-size: 18px; font-weight: 600">[Your city]</div></div>
+<div style="background: #1a1d19; padding: 12px"><div class="mono" style="font-size: 10px; color: #8f978a">Focus</div><div style="font-family: 'Chakra Petch', sans-serif; font-size: 18px; font-weight: 600">Hardware</div></div>
+</div>
+</div>
+</section>
+
+<section id="builds" style="border-top: 1px solid #2c312a">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px">
+<div><div class="mono" style="font-size: 12px; color: var(--accent)">01 // Mission files</div>
+<h2 style="margin: 8px 0 0; font-family: 'Chakra Petch', sans-serif; font-size: 48px; line-height: 1.05; color: #eef1e8">Builds</h2></div>
+<p style="margin: 0; color: #a3aa9c; max-width: 420px">Selected projects. Each file covers the problem, the build, and the result.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 24px">
+<article class="brk" style="border: 1px solid #2f352c; background: #181b17; display: flex; flex-direction: column">
+<!-- PHOTO: replace this div with <img src="images/your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16 / 10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #222720; border-bottom: 1px solid #2f352c; display: flex; align-items: center; justify-content: center; color: #8f978a; font-family: 'IBM Plex Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8f978a"><span>File 001</span><span style="color: var(--accent)">Electronics</span></div>
+<h3 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 24px; line-height: 1.2; color: #eef1e8">[Project name]</h3>
+<p style="margin: 0; color: #a3aa9c; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8f978a; padding-top: 10px; border-top: 1px dashed #343b30">Kit: [parts, tools, software]</div>
+</div>
+</article>
+<article class="brk" style="border: 1px solid #2f352c; background: #181b17; display: flex; flex-direction: column">
+<!-- PHOTO: replace this div with <img src="images/your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16 / 10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #222720; border-bottom: 1px solid #2f352c; display: flex; align-items: center; justify-content: center; color: #8f978a; font-family: 'IBM Plex Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8f978a"><span>File 002</span><span style="color: var(--accent)">3D print</span></div>
+<h3 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 24px; line-height: 1.2; color: #eef1e8">[Project name]</h3>
+<p style="margin: 0; color: #a3aa9c; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8f978a; padding-top: 10px; border-top: 1px dashed #343b30">Kit: [parts, tools, software]</div>
+</div>
+</article>
+<article class="brk" style="border: 1px solid #2f352c; background: #181b17; display: flex; flex-direction: column">
+<!-- PHOTO: replace this div with <img src="images/your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16 / 10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #222720; border-bottom: 1px solid #2f352c; display: flex; align-items: center; justify-content: center; color: #8f978a; font-family: 'IBM Plex Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8f978a"><span>File 003</span><span style="color: var(--accent)">Robotics</span></div>
+<h3 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 24px; line-height: 1.2; color: #eef1e8">[Project name]</h3>
+<p style="margin: 0; color: #a3aa9c; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8f978a; padding-top: 10px; border-top: 1px dashed #343b30">Kit: [parts, tools, software]</div>
+</div>
+</article>
+<article class="brk" style="border: 1px solid #2f352c; background: #181b17; display: flex; flex-direction: column">
+<!-- PHOTO: replace this div with <img src="images/your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16 / 10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #222720; border-bottom: 1px solid #2f352c; display: flex; align-items: center; justify-content: center; color: #8f978a; font-family: 'IBM Plex Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8f978a"><span>File 004</span><span style="color: var(--accent)">Woodwork</span></div>
+<h3 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 24px; line-height: 1.2; color: #eef1e8">[Project name]</h3>
+<p style="margin: 0; color: #a3aa9c; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8f978a; padding-top: 10px; border-top: 1px dashed #343b30">Kit: [parts, tools, software]</div>
+</div>
+</article>
+<article class="brk" style="border: 1px solid #2f352c; background: #181b17; display: flex; flex-direction: column">
+<!-- PHOTO: replace this div with <img src="images/your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16 / 10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #222720; border-bottom: 1px solid #2f352c; display: flex; align-items: center; justify-content: center; color: #8f978a; font-family: 'IBM Plex Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8f978a"><span>File 005</span><span style="color: var(--accent)">Code</span></div>
+<h3 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 24px; line-height: 1.2; color: #eef1e8">[Project name]</h3>
+<p style="margin: 0; color: #a3aa9c; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8f978a; padding-top: 10px; border-top: 1px dashed #343b30">Kit: [parts, tools, software]</div>
+</div>
+</article>
+<article class="brk" style="border: 1px solid #2f352c; background: #181b17; display: flex; flex-direction: column">
+<!-- PHOTO: replace this div with <img src="images/your-photo.jpg" alt="describe it" style="width:100%;aspect-ratio:16 / 10;object-fit:cover;display:block"> -->
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #222720; border-bottom: 1px solid #2f352c; display: flex; align-items: center; justify-content: center; color: #8f978a; font-family: 'IBM Plex Mono', monospace; font-size: 13px">Project photo</div>
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mono" style="display: flex; justify-content: space-between; font-size: 11px; color: #8f978a"><span>File 006</span><span style="color: var(--accent)">Repair</span></div>
+<h3 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 24px; line-height: 1.2; color: #eef1e8">[Project name]</h3>
+<p style="margin: 0; color: #a3aa9c; font-size: 15px">What it is, the problem it solves, and one thing you learned building it.</p>
+<div class="mono" style="font-size: 11px; color: #8f978a; padding-top: 10px; border-top: 1px dashed #343b30">Kit: [parts, tools, software]</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="loadout" style="border-top: 1px solid #2c312a; background: #161915">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 40px">
+<div><div class="mono" style="font-size: 12px; color: var(--accent)">02 // Equipment</div>
+<h2 style="margin: 8px 0 0; font-family: 'Chakra Petch', sans-serif; font-size: 48px; line-height: 1.05; color: #eef1e8">Loadout</h2></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px">
+<div style="border: 1px solid #2f352c; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<div class="mono" style="font-size: 12px; color: #eef1e8">A · Fabrication</div>
+<ul style="margin: 0; padding-left: 18px; color: #a3aa9c; display: flex; flex-direction: column; gap: 6px"><li>3D printing (FDM)</li><li>CAD modelling</li><li>Laser cutting</li><li>Hand &amp; power tools</li></ul>
+</div>
+<div style="border: 1px solid #2f352c; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<div class="mono" style="font-size: 12px; color: #eef1e8">B · Electronics</div>
+<ul style="margin: 0; padding-left: 18px; color: #a3aa9c; display: flex; flex-direction: column; gap: 6px"><li>Soldering</li><li>Arduino / microcontrollers</li><li>Sensors &amp; motors</li><li>Circuit design</li></ul>
+</div>
+<div style="border: 1px solid #2f352c; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<div class="mono" style="font-size: 12px; color: #eef1e8">C · Code</div>
+<ul style="margin: 0; padding-left: 18px; color: #a3aa9c; display: flex; flex-direction: column; gap: 6px"><li>C / C++</li><li>Python</li><li>[Add a language]</li></ul>
+</div>
+<div style="border: 1px solid #2f352c; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<div class="mono" style="font-size: 12px; color: #eef1e8">D · On the bench</div>
+<ul style="margin: 0; padding-left: 18px; color: #a3aa9c; display: flex; flex-direction: column; gap: 6px"><li>[Your printer]</li><li>[Your iron]</li><li>[Your multimeter]</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="log" style="border-top: 1px solid #2c312a">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 40px">
+<div><div class="mono" style="font-size: 12px; color: var(--accent)">03 // Timeline</div>
+<h2 style="margin: 8px 0 0; font-family: 'Chakra Petch', sans-serif; font-size: 48px; line-height: 1.05; color: #eef1e8">Field log</h2></div>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #2f352c">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 22px 0; border-bottom: 1px solid #2f352c"><div class="mono" style="width: 120px; font-size: 13px; color: var(--accent)">[Year]</div><div style="flex: 1 1 400px"><div style="font-family: 'Chakra Petch', sans-serif; font-size: 20px; font-weight: 600; color: #eef1e8">[Competition, award or milestone]</div><div style="color: #a3aa9c">One line on what happened.</div></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 22px 0; border-bottom: 1px solid #2f352c"><div class="mono" style="width: 120px; font-size: 13px; color: var(--accent)">[Year]</div><div style="flex: 1 1 400px"><div style="font-family: 'Chakra Petch', sans-serif; font-size: 20px; font-weight: 600; color: #eef1e8">[Club, team or course joined]</div><div style="color: #a3aa9c">One line on what happened.</div></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 22px 0; border-bottom: 1px solid #2f352c"><div class="mono" style="width: 120px; font-size: 13px; color: var(--accent)">[Year]</div><div style="flex: 1 1 400px"><div style="font-family: 'Chakra Petch', sans-serif; font-size: 20px; font-weight: 600; color: #eef1e8">First build</div><div style="color: #a3aa9c">Where it all started.</div></div></div>
+</div>
+</div>
+</section>
+
+<section id="contact" style="border-top: 1px solid #2c312a; background: #161915">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div class="mono" style="font-size: 12px; color: var(--accent)">04 // Comms</div>
+<h2 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 48px; line-height: 1.05; color: #eef1e8">Open a channel</h2>
+<p style="margin: 0; color: #a3aa9c; max-width: 440px">Got a project, a part that needs designing, or a build to swap notes on? Send a message.</p>
+</div>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #2f352c" class="mono">
+<a href="mailto:you@example.com" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid #2f352c; font-size: 14px"><span style="color: #8f978a">Email</span><span>[your email]</span></a>
+<a href="#" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid #2f352c; font-size: 14px"><span style="color: #8f978a">GitHub</span><span>[@handle]</span></a>
+<a href="#" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid #2f352c; font-size: 14px"><span style="color: #8f978a">Instagram</span><span>[@handle]</span></a>
+<a href="#" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid #2f352c; font-size: 14px"><span style="color: #8f978a">Printables</span><span>[@handle]</span></a>
+</div>
+</div>
+<div class="mono" style="max-width: 1240px; margin: 0 auto; padding: 20px 32px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 11px; color: #8f978a">
+<span>© 2026 AJS · Built at the bench</span><span>End of transmission ▪</span>
+</div>
+</section>
+
+</div>
+</body>
+</html>
